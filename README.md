@@ -10,6 +10,10 @@
 [![Yjs](https://img.shields.io/badge/Yjs-CRDT-FF5722)](https://github.com/yjs/yjs)
 [![MongoDB](https://img.shields.io/badge/MongoDB-Atlas-47A248?logo=mongodb&logoColor=white)](https://www.mongodb.com/)
 
+[![Vercel](https://img.shields.io/badge/Vercel-Deployed-000?logo=vercel&logoColor=white)](https://vercel.com/sahaianshul/synccanvas-client)
+[![Render](https://img.shields.io/badge/Render-Deployed-46E3B7?logo=render&logoColor=white)](https://dashboard.render.com/web/synccanvas-server)
+[![GitHub Deployments](https://img.shields.io/github/deployments/sahaianshul/synccanvas/production?label=GitHub%20Deployments&logo=github)](https://github.com/SahaiAnshul/SyncCanva/deployments)
+
 **SyncCanvas** is an enterprise-grade, real-time collaborative workspace that merges an **infinite interactive whiteboard** with a **multiplayer code editor** and an **integrated multi-language execution engine**. Built for high-performance engineering teams, hackathons, and technical interviews, SyncCanvas allows developers to brainstorm system architectures, write code together concurrently, and execute programs in real time.
 
 ---
